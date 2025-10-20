@@ -1,0 +1,1 @@
+Developing personal portfolio using frontend technologies.
